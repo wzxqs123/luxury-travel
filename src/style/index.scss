@@ -1,0 +1,20 @@
+@import './iconfont.css';
+
+.test {
+  // 可以通过 @apply 多个样式封装整体样式
+  @apply mt-4 ml-4;
+
+  padding-top: 4px;
+  color: red;
+}
+
+:root,
+page {
+  // 修改按主题色
+  --wot-color-theme: #ffd832;
+
+  // 修改按钮背景色
+  --wot-button-primary-bg-color: #ffd832;
+  --wot-button-primary-color: #2f2f2f;
+  --wot-calendar-range-color: rgba(255, 216, 50, 0.1);
+}
